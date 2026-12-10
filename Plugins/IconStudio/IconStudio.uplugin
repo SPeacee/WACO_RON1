@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "IconStudio",
+	"Description": "Easily create asset icons and portait textures directly in-engine with transparency",
+	"Category": "Other",
+	"CreatedBy": "Brad Durham",
+	"CreatedByURL": "http://octoberdesign.co",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "4.27",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": true
+}

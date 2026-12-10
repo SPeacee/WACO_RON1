@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 10,
+	"VersionName": "10.3.6400.0",
+	"FriendlyName": "Simplygon Plugin",
+	"Description": "Mesh optimization plugin with support for: Static and Skeletal mesh reduction through LOD recipes, Standin actor for kitbashing, HLOD, Actor Merging and Level LOD proxy generation.",
+	"Category": "Simplygon",
+	"CreatedBy": "Simplygon Studios (Microsoft)",
+	"CreatedByURL": "https://www.simplygon.com",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EnabledByDefault": false,
+	"CanContainContent": true,
+	"EngineVersion_Ignored": "5.3.0",
+	"CanContainContent": true,
+	"Installed": false
+}

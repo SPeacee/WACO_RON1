@@ -1,0 +1,34 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Easy Input Remapping",
+	"Description": "Functions that allow for key rebinding in blueprints",
+	"Category": "Easy Input Remapping",
+	"CreatedBy": "Jayden Miller",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "https://forums.unrealengine.com/showthread.php?94930-Easy-Input-Remapping-Plugin-Support-Thread",
+	"EngineVersion": "4.20",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "InputRemapping",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux",
+				"XboxOneGDK",
+				"XSX",
+				"PS4",
+				"PS5"
+			]
+		}
+	]
+}

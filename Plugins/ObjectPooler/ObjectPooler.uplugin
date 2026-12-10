@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Object Pooler",
+	"Description": "The object pool design pattern improves performance by allocating a set amount of objects ready for use, then retrieving those objects at runtime whenever needed.",
+	"Category": "Performance",
+	"CreatedBy": "Ali El Saleh",
+	"CreatedByURL": "alielsaleh.com",
+	"DocsURL": "https://www.alielsaleh.com/ue4-plugins/object-pooler-docs",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/5de7399a372d4bc481ccb4b2960f54fb",
+	"SupportURL": "https://www.alielsaleh.com/ue4-plugins/object-pooler-guide",
+	"EngineVersion": "4.27",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "ObjectPooler",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux",
+				"Android",
+				"IOS"
+			]
+		}
+	]
+}
